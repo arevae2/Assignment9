@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Aesop’s Fables – The Wolf in Sheep’s Clothing</title>
+    <link rel="icon" type="image/png" href="favicon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Cinzel+Decorative:wght@700&family=Bodoni+Moda:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      @font-face {
+        font-family: "myFirstFont";
+        src: url("fonts/sansation_light.woff") format("woff");
+        font-weight: 300;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Bodoni Moda", Georgia, "Times New Roman", serif;
+        line-height: 1.6;
+        color: #333;
+        background: url("background.jpg") center/cover no-repeat fixed;
+      }
+      #page {
+        width: 928px;
+        min-height: 612px;
+        background: rgba(255, 255, 255, 0.9);
+        margin: 40px auto;
+        padding: 0 48px 40px 48px;
+        border: 1px solid #bbb;
+        box-shadow: 2px 3px 12px #888;
+        box-sizing: border-box;
+        position: relative;
+        z-index: 2;
+        max-width: 100%;
+      }
+
+      h1 {
+        font-family: "UnifrakturMaguntia", "Cinzel Decorative", serif;
+        font-size: 48pt;
+        line-height: 1em;
+        text-align: center;
+        color: #ad0303;
+        font-weight: 700;
+        padding: 30px 0;
+        margin: 0;
+      }
+
+      p {
+        font-family: "myFirstFont", "Bodoni Moda", Georgia, serif;
+        font-size: 21px;
+        line-height: 1.6em;
+        color: #141414;
+        margin: 0 auto 1rem auto;
+        text-align: left;
+      }
+
+      .dropcap::first-letter {
+        float: left;
+        font-family: "Cinzel Decorative", serif;
+        font-size: 4.5rem;
+        line-height: 1;
+        font-weight: 700;
+        margin-right: 0.2em;
+        margin-top: 0.05em;
+        color: #ad0303;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+      }
+
+      .sheep {
+        display: block;
+        width: 220px;
+        max-width: 45%;
+        margin: 30px auto 0 auto;
+        position: relative;
+        z-index: 3;
+      }
+
+      @media (max-width: 750px) {
+        #page {
+          width: calc(100% - 2rem);
+          max-width: 928px;
+          padding: 0 16px;
+          height: auto;
+        }
+
+        p {
+          font-size: 24px;
+          line-height: 1.95;
+          max-width: 100ch;
+        }
+        .sheep {
+          width: 100%;
+          max-width: 100%;
+          margin: 12px 0 0 0;
+        }
+        h1 {
+          font-size: 36pt;
+          padding: 18px 8px;
+        }
+      }
+      .moral {
+        font-family: "UnifrakturMaguntia", "Cinzel Decorative", serif;
+        font-size: 32pt;
+        text-align: center;
+        color: #ad0303; /* rich red */
+        font-weight: 700;
+        margin-top: 150px;
+        text-shadow: 20px 20px 20px rgba(0, 0, 0, 0.3);
+        letter-spacing: 0.5px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="page">
+      <h1>The Wolf in Sheep's Clothing</h1>
+
+      <p class="dropcap">
+        A Wolf found great difficulty in getting at the sheep owing to the
+        vigilance of the shepherd and his dogs. But one day it found the skin of
+        a sheep that had been flayed and thrown aside, so it put it on over its
+        own pelt and strolled down among the sheep. The Lamb that belonged to
+        the sheep, whose skin the Wolf was wearing, began to follow the Wolf in
+        the Sheep's clothing; so, leading the Lamb a little apart, he soon made
+        a meal off her, and for some time he succeeded in deceiving the sheep,
+        and enjoying hearty meals.
+      </p>
+      <img src="sheep.png" alt="Sheep" class="sheep" />
+    </div>
+    <p class="moral">&#10087; Appearances are deceptive. &#10087;</p>
+  </body>
+</html>
